@@ -25,3 +25,4 @@ dependencyResolutionManagement {
 rootProject.name = "KAYMAK"
 
 include(":app")
+include(":study")
