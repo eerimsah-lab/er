@@ -1,6 +1,7 @@
 package com.example.study
 
 import android.content.Context
+import androidx.core.content.edit
 import org.json.JSONArray
 import org.json.JSONObject
 
@@ -21,20 +22,20 @@ class StudyRepository(context: Context) {
     }
 
     fun save(state: StudyUiState) {
-        preferences.edit()
-            .putString(KEY_TASKS, writeTasks(state.tasks))
-            .putString(KEY_SELECTED_TASK, state.selectedTaskId)
-            .putInt(KEY_TOTAL_MINUTES, state.stats.totalMinutes)
-            .putInt(KEY_TOTAL_SESSIONS, state.stats.totalSessions)
-            .putInt(KEY_COMPLETED_TASKS, state.stats.completedTasks)
-            .putInt(KEY_XP, state.stats.xp)
-            .putInt(KEY_COINS, state.stats.coins)
-            .putInt(KEY_STREAK, state.stats.streak)
-            .putString(KEY_LAST_STUDY_DAY, state.stats.lastStudyDay)
-            .putString(KEY_DAILY_MINUTES, writeDailyMinutes(state.stats.dailyMinutes))
-            .putBoolean(KEY_SOUND, state.soundEnabled)
-            .putBoolean(KEY_FUN_MESSAGES, state.funMessagesEnabled)
-            .apply()
+        preferences.edit {
+            putString(KEY_TASKS, writeTasks(state.tasks))
+            putString(KEY_SELECTED_TASK, state.selectedTaskId)
+            putInt(KEY_TOTAL_MINUTES, state.stats.totalMinutes)
+            putInt(KEY_TOTAL_SESSIONS, state.stats.totalSessions)
+            putInt(KEY_COMPLETED_TASKS, state.stats.completedTasks)
+            putInt(KEY_XP, state.stats.xp)
+            putInt(KEY_COINS, state.stats.coins)
+            putInt(KEY_STREAK, state.stats.streak)
+            putString(KEY_LAST_STUDY_DAY, state.stats.lastStudyDay)
+            putString(KEY_DAILY_MINUTES, writeDailyMinutes(state.stats.dailyMinutes))
+            putBoolean(KEY_SOUND, state.soundEnabled)
+            putBoolean(KEY_FUN_MESSAGES, state.funMessagesEnabled)
+        }
     }
 
     private fun readTasks(): List<StudyTask> = runCatching {

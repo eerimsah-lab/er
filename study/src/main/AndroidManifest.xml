@@ -12,7 +12,6 @@
             android:name=".MainActivity"
             android:configChanges="orientation|screenSize|keyboardHidden|smallestScreenSize"
             android:exported="true"
-            android:label="@string/app_name"
             android:theme="@style/Theme.Study">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
