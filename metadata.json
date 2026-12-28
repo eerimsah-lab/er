@@ -1,6 +1,6 @@
 {
-  "name": "KAYMAK",
-  "description": "Altın Sızıntı: 8 bölümlük 2 saatlik hikayeli, akıcı mekanikli ve yaratıcı temalı 3D FPS aksiyon oyunu.",
+  "name": "RİTİM",
+  "description": "Tablette sakin ve keyifli çalışma için odak zamanlayıcısı, görev listesi ve günlük ilerleme.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

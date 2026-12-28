@@ -22,6 +22,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "KAYMAK"
+rootProject.name = "RITIM"
 
 include(":app")
